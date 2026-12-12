@@ -16,9 +16,10 @@ and practical exercises in MySQL.
 
 | Session | Topic | Status |
 |---------|-------|--------|
-| Session 01 | MySQL Basics and Constraints | Completed |
-| Session 01.2 | Managing and Querying | Completed |
-| Session 01.3 | Database Design and Implementation from a Scenario | Completed |
+| Day 01 | MySQL Basics and Constraints | Completed |
+| Day 01.2 Follow_Up | Managing and Querying | Completed |
+| Session 01 Scenario | Database Design and Implementation from a Scenario | Completed |
+| CO1 DDL | Extended DDL Assignment | Completed |
 
 
 ## Learning Evidence

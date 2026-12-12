@@ -1,7 +1,7 @@
 /*
 --------------------------------------------------
 Course       : MySQL Practical
-Session      : Session 02
+Session      : Day_02
 Topic        : Database Design and Implementation
 Purpose      : Designing a Database for "CityCare Hospital"
 Author       : Navaneeth A

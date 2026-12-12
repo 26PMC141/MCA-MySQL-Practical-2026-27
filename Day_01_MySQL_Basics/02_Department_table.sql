@@ -1,7 +1,7 @@
 /*
 --------------------------------------------------
 Course       : MCA Sem 2
-Session      : MySQL Lab Manual – Session 1
+Session      : Day 01 - MySQL_Basics
 Topic        : Table Creation
 Purpose      : Create a Department table
 Author       : Navaneeth A

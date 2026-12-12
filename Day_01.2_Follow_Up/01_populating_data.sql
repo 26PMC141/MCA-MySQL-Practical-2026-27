@@ -1,7 +1,7 @@
 /*
 --------------------------------------------------
 Course       : MCA Sem 2
-Session      : Session 01 - Follow up
+Session      : Day 01.2 Follow_Up
 Topic        : Managing and Querying the College Database
 Purpose      : Part A: Populating the Database
 Author       : Navaneeth A
