@@ -18,7 +18,7 @@ and practical exercises in MySQL.
 |---------|-------|--------|
 | Session 01 | MySQL Basics and Constraints | Completed |
 | Session 01.2 | Managing and Querying | Completed |
-
+| Session 01.3 | Database Design and Implementation from a Scenario | Completed |
 
 
 ## Learning Evidence
